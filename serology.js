@@ -246,10 +246,8 @@ function saveAndPrintReport() {
         margin: 0;
         background: white;
     }
-    .print-container {
-        max-width: 700px;
-        width: 100%;
-        margin: 140px auto 0; /* ← increase this number to move content down */
+    .print-container { max-width: 700px; 
+    width: 100%; margin: 20px auto;
         font-size: 14px;
         font-weight: bold;
     }
